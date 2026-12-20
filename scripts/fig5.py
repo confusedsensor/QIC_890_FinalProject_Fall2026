@@ -1,4 +1,4 @@
-"""Reconstruct the Fig. 5 area ratios from the digitized markers in this project."""
+"""Compute Fig. 5 axial sideband area ratios and sensitivity sweeps."""
 from pathlib import Path
 import csv
 from statistics import NormalDist
@@ -91,8 +91,7 @@ def analyze(curves):
     for row in rows:
         print(row)
         state=row['state']
-        # Recalculate on the nominal grid, then perturb each vertical scale
-        # by +/-0.0003. These are numerical sensitivity tests, not noise models.
+        # Sensitivity to nominal frequency grid and +/-0.0003 vertical offset.
         nom={(k,s):(np.arange(50)*15-342.5,y,sig) for (k,s),(x,y,sig) in curves.items()}
         print('grid shift in R',estimate(nom,state,W)['R']-row['R'])
         ar,ab=row['Ar_kHz'],row['Ab_kHz']

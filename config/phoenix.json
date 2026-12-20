@@ -6,6 +6,5 @@
   "angles_deg": [0, 30, 45, 60],
   "example_angle_deg": 45,
   "carrier_us": [10, 20, 50, 100],
-  "reference_carrier_us": 10,
-  "status": "Illustrative design inputs. No measured Phoenix carrier time or beam angle is assumed."
+  "reference_carrier_us": 10
 }

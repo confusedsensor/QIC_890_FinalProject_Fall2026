@@ -34,9 +34,7 @@ def extract(path):
             series = [d['rect'] for d in dots if rect.contains(d['rect']) and
                       (max(d['fill']) > .5) == (when=='after')]
             assert len(series)==50
-            # Read the actual cap positions, including the separately drawn red caps.
-            # Caps belong to the same bar if their x coordinates coincide.
-            # Determine the two x locations from the plotted bar positions.
+            # Match error-bar caps at the known representative bar x-positions.
             cx = {('red','before'):356.735,('red','after'):352.92,
                   ('blue','before'):367.86,('blue','after'):347.352}[side,when]
             yy=[a.y for d in paths for item in d['items'] if item[0]=='l'

@@ -36,8 +36,8 @@ def extract(filename):
                  np.arange(3,11)/10)
     dots=markers(3.673)
     assert dots.shape==(6,2)
-    # Each main point has six segments (horizontal span, caps, vertical span,
-    # caps). Exclude the smooth curve that follows the six error-bar groups.
+    # Each main point has six error-bar segments (horizontal span, caps, vertical span,
+    # caps); the trailing smooth curve is ignored.
     group=strokes(150)
     rows=[]
     for j,(x,y) in enumerate(dots[::-1]):
