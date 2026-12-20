@@ -1,7 +1,5 @@
 # Motional thermometry of a sideband-cooled barium ion
 
-**Author:** Sumit Ghosh
-
 This repository contains the analysis code, digitized datasets, validation scripts, and figures that I wrote for my PHYS 768 / QIC 890 final project at the University of Waterloo. In this codebase, I reconstruct two published 138Ba+ thermometers, test the thermal sideband model against blue-sideband Rabi oscillations, and predict a last-phonon pulse for a candidate 137Ba+ transition.
 
 Section 8 of my report summarizes the results from Sections 4–6 and requires no additional calculations.

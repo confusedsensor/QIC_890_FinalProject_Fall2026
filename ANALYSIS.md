@@ -1,7 +1,5 @@
 # Methods and source data
 
-**Author:** Sumit Ghosh
-
 ## Section 3 calculation check
 Run `python3 checks/check_sideband_ratio.py` from the project root with Python 3.9 or later; no external packages are needed. I wrote this script to sum the red and blue responses independently over a grid of occupations, pulse durations, and detunings, including resonant saturation, while verifying the thermal probability cutoff and the ground-state limit. I express angular frequencies in units of the ground-state blue-sideband Rabi frequency and time in its inverse. This serves as an internal check of my equations rather than a comparison with experimental data.
 
