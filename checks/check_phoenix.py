@@ -1,6 +1,6 @@
 """Test the calibration against coherent dynamics retaining off-resonant terms.
 
-Run python checks/check_phoenix.py from the extracted project root.
+Run python checks/check_phoenix.py from the project root.
 Internal levels S,D share one harmonic mode. Frequencies are in Hz, so the
 propagator is exp(-2 pi i (H/h) t). No optical reset is applied in this test.
 """

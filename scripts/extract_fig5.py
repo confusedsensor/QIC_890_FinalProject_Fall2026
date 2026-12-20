@@ -1,4 +1,4 @@
-"""Extract Fig. 5 vector objects from the supplied APS version, page 043401-3."""
+"""Extract Fig. 5 vector objects from the APS vector PDF, page 043401-3."""
 from pathlib import Path
 import csv
 import sys
