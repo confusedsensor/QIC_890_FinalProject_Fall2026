@@ -1,0 +1,11 @@
+{
+  "mode": "axial",
+  "mass_u": 137.0,
+  "wavelength_nm": 1762.0,
+  "frequency_kHz": 740.0,
+  "angles_deg": [0, 30, 45, 60],
+  "example_angle_deg": 45,
+  "carrier_us": [10, 20, 50, 100],
+  "reference_carrier_us": 10,
+  "status": "Illustrative design inputs. No measured Phoenix carrier time or beam angle is assumed."
+}
